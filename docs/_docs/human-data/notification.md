@@ -26,7 +26,7 @@ A BDBag file contains metadata and information on how to download the data files
 
 Click the RID to open the desired dataset or, if you want to download all the files in all the datasets in your DAR, click **Explore** to the right of the *Requested Datasets* section.
 
-Then click **Export** at the top right corner and select **BDBag**. This downloads a `dataset.zip` file to your computer. ]
+Then click **Export** at the top right corner and select **BDBag**. This downloads a `dataset.zip` file to your computer. Note that the zip does not include the actual data files.
 
 To download the data files, follow the instructions in [Exporting Data from FaceBase]({{ "/docs/Exporting-Data-from-FaceBase/" | relative_url }}).
 

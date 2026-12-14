@@ -3,7 +3,7 @@ title: Controlled-Access Human Data - Policy and Requests
 permalink: /docs/human-data/
 ---
 
-Controlled-access data is available to authorized users for specific research use only after submitting Data Access Request (DAR) and receiving approval by the Data Access Committee (DAC). The request process is described below.
+Controlled-access data is available to authorized users for specific research use only after submitting a Data Access Request (DAR) and receiving approval by the Data Access Committee (DAC). The request process is described below.
 
 ## Before You Begin
 

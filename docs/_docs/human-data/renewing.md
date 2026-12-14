@@ -25,7 +25,5 @@ To submit your close-out, complete the following form and send it to the DAC at 
 
 ## Questions
 
-If you have any questions regarding this process please contact the FaceBase Help Desk via email: **help AT facebase.org**.
-
 - **About the close-out form, renewal or close-out status, or policy:** contact the NIDCR FaceBase Data Access Committee (DAC) at <a href="mailto:nidcrfacebasedac@mail.nih.gov">nidcrfacebasedac@mail.nih.gov</a>.
 - **About technical problems with submitting the renewal or close-out:** contact the FaceBase Help Desk at <a href="mailto:help@facebase.org">help@facebase.org</a>.
