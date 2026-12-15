@@ -26,7 +26,7 @@ Not all assay types are entered the same way. Find your data in the table below 
 
 ### The five steps {#the-five-steps}
 
-All of the instructions that follow assume you are [logged in to the FaceBase site](../Data-Submission-Process/#prerequisites-for-submitting-data).
+All of the instructions that follow assume you are [logged in to the FaceBase site](../Data-Submission-Process/#before-you-begin).
 
 1. [Create biosamples](#create-biosamples) to describe the biological samples in your study.
 2. [Upload files](#upload-files) — in batch with the DERIVA client tools, or one at a time through the browser.
@@ -45,6 +45,8 @@ All of the instructions that follow assume you are [logged in to the FaceBase si
 >**Entering a lot of records?** Two tools can save you time: [Clone](#multi-record-entry) creates several similar records at once, and [Bulk edit](#bulk-edit) changes a field across records you've already saved.
 
 ## Step 1. Create biosamples {#create-biosamples}
+
+Detailed biosample metadata, such as species, age stage, anatomy, and genotype, is what lets others understand and reuse your data and lets computational tools compare it with other datasets.
 
 1. From the Dataset record, go to the *Biosample* section.
     - If you do not see the *Biosample* section, click the *Show empty sections* button near the top right of the page.
@@ -82,6 +84,8 @@ Best for a small number of files.
 Because you started from the biosample record, these files are already associated with it and you can skip [Step 3](#link-files).
 
 ## Step 3. Link files to their biosamples {#link-files}
+
+Linking each file to its biosample records exactly where the data came from, which is essential for anyone reanalyzing your files.
 
 Files uploaded with the DERIVA client tools arrive in the dataset unassociated. This step tells FaceBase which biosample each file belongs to.
 

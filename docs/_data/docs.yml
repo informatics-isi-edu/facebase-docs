@@ -27,7 +27,7 @@
   - renewing
 - title: Submitting Data
   docs:
-#  - submitter-introduction
+  - submitter-introduction
   - training-videos
   - Data-Submission-Key-Concepts
   - Data-Submission-Process
@@ -36,6 +36,7 @@
   - Describe-Experiments-and-Biosamples
   - Upload-Files
   - Quality-Control-Rules
+  - Journal-Review
   - Dataset-Status
   - Self-Guided-Tutorial
 
